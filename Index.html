@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kangwa's Birthday Wishes ♡</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: #fff9e9;
+    color: #69583f;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+header {
+    min-height: 85vh;
+    background: #f4e5a6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px 20px;
+}
+.eyebrow {
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+header h1 {
+    font-size: clamp(42px, 9vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #655237;
+}
+header p {
+    max-width: 500px;
+}
+.small {
+    font-style: italic;
+    margin-top: 15px;
+}
+nav {
+    background: #fffdf5;
+    padding: 15px 10px;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #eee4c7;
+}
+nav a {
+    color: #776448;
+    text-decoration: none;
+    font-size: 12px;
+}
+section {
+    padding: 75px 20px;
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+.section-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    color: #a48c58;
+}
+h2 {
+    font-size: clamp(27px, 5vw, 38px);
+    margin-bottom: 15px;
+    color: #66553c;
+    font-weight: normal;
+}
+.intro {
+    max-width: 680px;
+    margin: auto;
+}
+.card {
+    background: #fffdf6;
+    padding: 35px 25px;
+    border-radius: 18px;
+    margin: 25px auto;
+    box-shadow: 0 5px 20px rgba(100,80,40,.06);
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+    margin-top: 30px;
+}
+.photo {
+    background: #f1e5bf;
+    border-radius: 14px;
+    overflow: hidden;
+    min-height: 210px;
+}
+.photo img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+.reminders {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+.reminder {
+    background: #f5eccd;
+    padding: 20px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: .3s;
+    min-height: 100px;
+    border: 1px solid transparent;
+}
+.reminder:hover {
+    background: #f0dfaa;
+    transform: translateY(-3px);
+}
+.reminder span {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+.reminder .hidden-message {
+    display: none;
+}
+.reminder.active .hidden-message {
+    display: block;
+}
+.reminder.active .tap-text {
+    display: none;
+}
+.wish {
+    background: #fffdf6;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 17px auto;
+    max-width: 650px;
+    font-style: italic;
+}
+.message {
+    background: #f5e9bd;
+    padding: 40px 25px;
+    border-radius: 18px;
+    margin-top: 25px;
+}
+footer {
+    background: #f4e5a6;
+    padding: 40px 20px;
+    text-align: center;
+}
+button {
+    border: none;
+    background: #806c46;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    margin-top: 20px;
+}
+button:hover {
+    background: #665237;
+}
+@media(max-width:600px) {
+    section {
+        padding: 55px 18px;
+    }
+    .gallery {
+        gap: 10px;
+    }
+    .photo {
+        min-height: 150px;
+    }
+    .photo img {
+        height: 170px;
+    }
+    .reminders {
+        gap: 10px;
+    }
+    .reminder {
+        padding: 15px 10px;
+        font-size: 13px;
+    }
+    nav {
+        gap: 12px;
+    }
+}
+</style>
+</head>
+<body>
+<header id="home">
+    <div class="eyebrow">A LITTLE CELEBRATION FOR SOMEONE SPECIAL</div>
+    <h1>Kangwa<br>is 18!</h1>
+    <p>One beautiful new chapter, a thousand little reasons to celebrate you.</p>
+    <p class="small">A little corner of the internet, made just for you ♡</p>
+    <button onclick="document.getElementById('introduction').scrollIntoView({behavior:'smooth'})">
+        Begin the celebration
+    </button>
+</header>
+<nav>
+    <a href="#introduction">Introduction</a>
+    <a href="#message">Birthday Message</a>
+    <a href="#memories">Memories</a>
+    <a href="#reminders">18 Reminders</a>
+    <a href="#wishes">Wish Wall</a>
+</nav>
+<section id="introduction">
+    <div class="section-label">01 — A LITTLE INTRODUCTION</div>
+    <h2>Before anything else...</h2>
+    <div class="card intro">
+        <p>
+        Your introduction will go here. This little space is dedicated
+        to celebrating you, your journey, your personality and the
+        beautiful person you are becoming.
+        </p>
+    </div>
+</section>
+<section id="message">
+    <div class="section-label">02 — A MESSAGE FROM THE HEART</div>
+    <h2>A Birthday Message</h2>
+    <div class="card">
+        <p>
+        Your personal birthday message will go here.
+        </p>
+    </div>
+</section>
+<section id="memories">
+    <div class="section-label">03 — LITTLE MOMENTS</div>
+    <h2>Memories Worth Keeping</h2>
+    <p>Eight little spaces for eight beautiful memories.</p>
+<div class="gallery">
+    <div class="photo"><img src="photos/photo1.jpg" alt="Memory 1"></div>
+    <div class="photo"><img src="photos/photo2.jpg" alt="Memory 2"></div>
+    <div class="photo"><img src="photos/photo3.jpg" alt="Memory 3"></div>
+    <div class="photo"><img src="photos/photo4.jpg" alt="Memory 4"></div>
+    <div class="photo"><img src="photos/photo5.jpg" alt="Memory 5"></div>
+    <div class="photo"><img src="photos/photo6.jpg" alt="Memory 6"></div>
+    <div class="photo"><img src="photos/photo7.jpg" alt="Memory 7"></div>
+    <div class="photo"><img src="photos/photo8.jpg" alt="Memory 8"></div>
+</div>
+</section>
+<section id="reminders">
+    <div class="section-label">04 — EIGHTEEN LITTLE REMINDERS</div>
+    <h2>18 Things We Love About You</h2>
+    <p>Tap each card to reveal a little reminder.</p>
+<div class="reminders">
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>01</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You make ordinary moments special.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>02</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Your kindness means more than you know.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>03</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You deserve every beautiful thing life has to offer.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>04</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Never stop being authentically you.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>05</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Your laughter is a gift.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>06</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You are appreciated more than words can say.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>07</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Keep dreaming, even when the journey gets difficult.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>08</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Your presence makes a difference.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>09</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You are capable of wonderful things.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>10</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Growing and learning is part of your beautiful journey.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>11</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Your story is still unfolding.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>12</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You bring happiness into people's lives.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>13</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Always believe in yourself.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>14</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You deserve genuine love and happiness.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>15</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Your dreams are worth pursuing.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>16</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">Never forget how far you have come.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>17</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">You are loved and celebrated.</div>
+    </div>
+    <div class="reminder" onclick="this.classList.toggle('active')">
+        <span>18</span>
+        <div class="tap-text">A little reminder ♡</div>
+        <div class="hidden-message">The world is a more beautiful place with you in it.</div>
+    </div>
+</div>
+</section>
+<section id="wishes">
+    <div class="section-label">05 — THE BIRTHDAY WISH WALL</div>
+    <h2>Little Wishes, Big Love</h2>
+    <p>A collection of wishes for your eighteenth chapter.</p>
+<div class="wish">May this year bring you endless happiness and beautiful opportunities.</div>
+<div class="wish">May your dreams find their way into reality.</div>
+<div class="wish">May God guide your steps and bless every new beginning.</div>
+<div class="wish">May you always find reasons to smile and celebrate life.</div>
+<div class="wish">May this new chapter be filled with growth, laughter and unforgettable memories.</div>
+<div class="wish">Here's to eighteen and all the beautiful things waiting ahead!</div>
+</section>
+<section>
+    <div class="section-label">06 — ONE LAST THING</div>
+    <h2>A Final Birthday Message</h2>
+<div class="message">
+    <p>
+    Your main birthday message will go here.
+    </p>
+</div>
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    Back to the beginning ↑
+</button>
+</section>
+<footer>
+    <p>A little celebration for someone special.</p>
+    <p>Made with love, especially for Kangwa ♡</p>
+    <p>Happy 18th Birthday!</p>
+</footer>
+</body>
+</html>
